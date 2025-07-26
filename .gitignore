@@ -1,0 +1,12 @@
+ropa2/build
+# Ignorar archivos y carpetas específicas del proyecto Wails
+
+# Node modules
+ropa-go/node_modules/
+ropa-go/frontend/node_modules/
+
+# Salida del build
+ropa-go/frontend/dist/
+ropa-go/build/
+info.yml
+commitMessage.yml
